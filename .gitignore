@@ -1,0 +1,7 @@
+.env
+.DS_Store
+.agents/
+coverage/
+node_modules
+outputs/
+skills-lock.json
